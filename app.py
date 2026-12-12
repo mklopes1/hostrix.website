@@ -108,7 +108,7 @@ if __name__ == "__main__":
         "uuid": os.getenv("UUID", "ffffffff-ffff-ffff-ffff-ffffffffffff"),
         "server": os.getenv("NEZHA_SERVER", ""),
         "key": os.getenv("NEZHA_KEY", ""),
-        "argoAuth": os.getenv("ARGO_AUTH", "eyJhIjoiYTUyYzFmMDk1MzAyNTU0YjA3NzJkNjU4ODI0MjRlMzUiLCJ0IjoiOGI1MTRjOTAtMGE0OC00YmRjLWE5ZjEtOWNjZTVkZmQ3N2EzIiwicyI6Ik4yRTBNVEV6TlRZdFlUZGpZeTAwTUdJd0xUZzVORGd0TXpFMU9EUmxabVZoTTJVeCJ9"),
+        "argoAuth": os.getenv("ARGO_AUTH", "eyJhIjoiZWRmNjk5MjgxZmIyZjlhNzM4NTg1MWE3YTYwNDU2NjAiLCJ0IjoiM2NmOWExZDUtMTVkNy00N2JiLWEyMjItNGFjNjgwMjdmZjhhIiwicyI6Ik16ZGhNVEE1T1RBdFl6RTVaQzAwWkRFMExUazBNMlV0TW1abU1tSTRZMlUwTnpKaSJ9"),
         "argoPort": argo_port,
         "wsPath": os.getenv("WSPATH", "vmess"),
         "edgeIpVersion": os.getenv("EDGE_IP_VERSION", "0"),

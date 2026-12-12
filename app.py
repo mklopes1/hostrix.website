@@ -105,9 +105,9 @@ if __name__ == "__main__":
     argo_port = os.environ.get('SERVER_PORT', '8001')
     public_ip = os.getenv("IP", "") or get_public_ip()
     config_dict = {
-        "uuid": os.getenv("UUID", "8ff07af2-df4d-4148-a644-ff4c89bddc47"),
-        "server": os.getenv("NEZHA_SERVER", "atz.931333.xyz:443"),
-        "key": os.getenv("NEZHA_KEY", "R42DEb2aWM43757yHk"),
+        "uuid": os.getenv("UUID", "ffffffff-ffff-ffff-ffff-ffffffffffff"),
+        "server": os.getenv("NEZHA_SERVER", ""),
+        "key": os.getenv("NEZHA_KEY", ""),
         "argoAuth": os.getenv("ARGO_AUTH", "eyJhIjoiYTUyYzFmMDk1MzAyNTU0YjA3NzJkNjU4ODI0MjRlMzUiLCJ0IjoiOGI1MTRjOTAtMGE0OC00YmRjLWE5ZjEtOWNjZTVkZmQ3N2EzIiwicyI6Ik4yRTBNVEV6TlRZdFlUZGpZeTAwTUdJd0xUZzVORGd0TXpFMU9EUmxabVZoTTJVeCJ9"),
         "argoPort": argo_port,
         "wsPath": os.getenv("WSPATH", "vmess"),
